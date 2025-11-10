@@ -1,0 +1,494 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Prestige Estates - Luxury Real Estate</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="logo">Prestige<span>.</span>Estates</div>
+            <nav>
+                <a href="#featured">Listings</a>
+                <a href="#about">About</a>
+                <a href="#case-studies">Success Stories</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Find Your Dream Home Today</h1>
+            <p>Discover exceptional properties in the most sought-after locations. Personalized service from expert agents who understand luxury real estate.</p>
+            <a href="#featured" class="cta-button">Explore Listings</a>
+        </div>
+    </section>
+
+    <!-- Search Bar -->
+    <section class="search-section">
+        <div class="search-container">
+            <form class="search-form" id="searchForm">
+                <div class="form-group">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" placeholder="City or neighborhood" required>
+                </div>
+                <div class="form-group">
+                    <label for="price">Max Price</label>
+                    <input type="number" id="price" placeholder="e.g., 5000000" required>
+                </div>
+                <div class="form-group">
+                    <label for="type">Property Type</label>
+                    <select id="type" required>
+                        <option value="">Select Type</option>
+                        <option value="residential">Residential</option>
+                        <option value="penthouse">Penthouse</option>
+                        <option value="villa">Villa</option>
+                        <option value="estate">Estate</option>
+                    </select>
+                </div>
+                <button type="submit" class="search-btn">Search Properties</button>
+            </form>
+            <div class="results-preview" id="resultsPreview"></div>
+        </div>
+    </section>
+
+    <!-- Featured Listings -->
+   <!-- Featured Listings -->
+<section id="featured" class="featured">
+    <div class="container">
+        <h2 class="section-title">Featured Luxury Listings</h2>
+        <p class="section-subtitle">Handpicked properties representing the pinnacle of luxury living. Limited availability on these exclusive homes.</p>
+
+        <div class="listings-grid">
+            <!-- Listing 1 -->
+            <div class="listing-card fade-in">
+                <div class="listing-image">
+                    <img src="images/luxury penthouse.webp" alt="Modern Penthouse Suite">
+                </div>
+                <div class="listing-badge">Featured</div>
+                <div class="listing-info">
+                    <div class="listing-address">Platinum Heights, Downtown</div>
+                    <h3 class="listing-title">Modern Penthouse Suite</h3>
+                    <div class="listing-details">
+                        <span>🛏️ 4 Beds</span>
+                        <span>🚿 5 Baths</span>
+                        <span>📐 5,200 sq ft</span>
+                    </div>
+                    <p class="listing-description">Stunning panoramic city views, smart home automation, rooftop terrace with infinity pool, and private elevator access.</p>
+                    <div class="listing-price">$4,850,000</div>
+                    <a href="#contact" class="listing-cta">Schedule Viewing</a>
+                </div>
+            </div>
+
+            <!-- Listing 2 -->
+            <div class="listing-card fade-in">
+                <div class="listing-image">
+                    <img src="images/masterpiece.avif" alt="Architectural Masterpiece">
+                </div>
+                <div class="listing-badge">Hot</div>
+                <div class="listing-info">
+                    <div class="listing-address">Riverside Estates, Waterfront</div>
+                    <h3 class="listing-title">Architectural Masterpiece</h3>
+                    <div class="listing-details">
+                        <span>🛏️ 6 Beds</span>
+                        <span>🚿 7 Baths</span>
+                        <span>📐 8,400 sq ft</span>
+                    </div>
+                    <p class="listing-description">Contemporary design with floor-to-ceiling windows, wine cellar, home theater, tennis court, and private dock access.</p>
+                    <div class="listing-price">$7,250,000</div>
+                    <a href="#contact" class="listing-cta">Schedule Viewing</a>
+                </div>
+            </div>
+
+            <!-- Listing 3 -->
+            <div class="listing-card fade-in">
+                <div class="listing-image">
+                    <img src="images/villa historic.avif" alt="Historic Villa Estate">
+                </div>
+                <div class="listing-badge">New</div>
+                <div class="listing-info">
+                    <div class="listing-address">Hilltop Manor, Exclusive Enclave</div>
+                    <h3 class="listing-title">Historic Villa Estate</h3>
+                    <div class="listing-details">
+                        <span>🛏️ 5 Beds</span>
+                        <span>🚿 6 Baths</span>
+                        <span>📐 6,800 sq ft</span>
+                    </div>
+                    <p class="listing-description">Timeless elegance with manicured gardens, guest house, Olympic pool, and panoramic valley views on 3 acres.</p>
+                    <div class="listing-price">$5,995,000</div>
+                    <a href="#contact" class="listing-cta">Schedule Viewing</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section id="about" class="about">
+    <div class="container">
+        <h2 class="section-title">Why Prestige Estates?</h2>
+        <p class="section-subtitle">Luxury real estate demands expertise. We deliver results.</p>
+
+        <div class="about-content">
+            <div class="about-text">
+                <h3>Excellence. Experience. Results.</h3>
+                <p>With over 25 years in luxury real estate, Prestige Estates has facilitated over $2.8 billion in transactions. Our team of elite agents specializes in high-net-worth clientele and exclusive properties that others cannot access.</p>
+                <p>We don't just sell homes—we craft lifestyle experiences. Each property represents an opportunity for discerning clients to invest in excellence, legacy, and their future.</p>
+                <p>Our commitment to privacy, discretion, and white-glove service sets us apart. We handle every detail, from market analysis to closing, with meticulous attention to your interests.</p>
+
+                <div class="about-stats">
+                    <div class="stat-box">
+                        <div class="stat-number">$2.8B+</div>
+                        <div class="stat-label">In Lifetime Sales</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">450+</div>
+                        <div class="stat-label">Luxury Homes Sold</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">98%</div>
+                        <div class="stat-label">Client Satisfaction</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-number">25+</div>
+                        <div class="stat-label">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="about-image">
+                <img src="images/about.jpg" alt="Prestige Estates Team or Luxury Property">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Case Studies -->
+<section id="case-studies" class="case-studies">
+    <div class="container">
+        <h2 class="section-title">Recent Success Stories</h2>
+        <p class="section-subtitle">Exceptional sales in the last 90 days. Properties like these rarely return to market.</p>
+
+        <div class="case-grid">
+            <!-- Case Study 1 -->
+            <div class="case-card fade-in">
+                <div class="case-image">
+                    <img src="images/suite.avif" alt="Crystal Point Penthouse">
+                    <div class="sale-tag">Sold</div>
+                </div>
+                <div class="case-info">
+                    <div class="case-price">$6,450,000</div>
+                    <h3 class="case-title">Crystal Point Penthouse</h3>
+                    <div class="case-details">
+                        <div><strong>Status:</strong> Sold in 14 Days</div>
+                        <div><strong>Negotiation:</strong> Above Ask by 8%</div>
+                        <div><strong>List Date:</strong> September 2024</div>
+                        <div><strong>Days on Market:</strong> 14 Days</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 2 -->
+            <div class="case-card fade-in">
+                <div class="case-image">
+                    <img src="images/grand manor.avif" alt="Oakmont Grand Manor">
+                    <div class="sale-tag">Sold</div>
+                </div>
+                <div class="case-info">
+                    <div class="case-price">$8,750,000</div>
+                    <h3 class="case-title">Oakmont Grand Manor</h3>
+                    <div class="case-details">
+                        <div><strong>Status:</strong> Sold in 21 Days</div>
+                        <div><strong>Negotiation:</strong> 5% Above Ask</div>
+                        <div><strong>List Date:</strong> August 2024</div>
+                        <div><strong>Showings:</strong> 8 Qualified</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Case Study 3 -->
+            <div class="case-card fade-in">
+                <div class="case-image">
+                    <img src="images/riverside.avif" alt="Riverside Contemporary">
+                    <div class="sale-tag">Sold</div>
+                </div>
+                <div class="case-info">
+                    <div class="case-price">$5,200,000</div>
+                    <h3 class="case-title">Riverside Contemporary</h3>
+                    <div class="case-details">
+                        <div><strong>Status:</strong> Sold in 19 Days</div>
+                        <div><strong>Negotiation:</strong> 3% Above Ask</div>
+                        <div><strong>List Date:</strong> July 2024</div>
+                        <div><strong>Multiple Offers:</strong> 6 Received</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+    <!-- Testimonials -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Trusted by Discerning Clients</h2>
+            <p class="section-subtitle">Real feedback from high-net-worth individuals who've made their most important investment with us.</p>
+
+            <div class="testimonials-grid">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">RC</div>
+                        <div class="testimonial-info">
+                            <h4>Richard Chen</h4>
+                            <p>CEO, Tech Innovation</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"The professionalism and discretion were exceptional. Prestige Estates handled a complex transaction worth $7M with seamless coordination. They truly understand high-stakes real estate."</p>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">SM</div>
+                        <div class="testimonial-info">
+                            <h4>Sarah Mitchell</h4>
+                            <p>Executive & Investor</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"My agent went above and beyond. From market analysis to negotiation, every detail was handled with precision. I sold 40% above my initial expectations. Highly recommended."</p>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card fade-in">
+                    <div class="testimonial-header">
+                        <div class="testimonial-avatar">JA</div>
+                        <div class="testimonial-info">
+                            <h4>James & Amanda Wells</h4>
+                            <p>Real Estate Investors</p>
+                        </div>
+                    </div>
+                    <div class="stars">★★★★★</div>
+                    <p class="testimonial-text">"We've worked with many agents over the years. Prestige Estates is in a class of their own. The market expertise, network, and commitment to client success is unmatched."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <h2 class="section-title">Let's Find Your Dream Home</h2>
+            <p class="section-subtitle">Connect with our luxury real estate specialists today. Your personal agent awaits.</p>
+
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="cname">Full Name *</label>
+                    <input type="text" id="cname" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cemail">Email Address *</label>
+                    <input type="email" id="cemail" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cphone">Phone Number *</label>
+                    <input type="tel" id="cphone" name="phone" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="cproperty">Interested Property Type *</label>
+                    <select id="cproperty" name="propertyType" required>
+                        <option value="">Select Type</option>
+                        <option value="penthouse">Penthouse</option>
+                        <option value="villa">Villa</option>
+                        <option value="estate">Estate</option>
+                        <option value="contemporary">Contemporary</option>
+                        <option value="other">Other</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="cmessage">Message (Optional)</label>
+                    <textarea id="cmessage" name="message" placeholder="Tell us about your ideal property..."></textarea>
+                </div>
+
+                <button type="submit">Schedule Consultation</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <!-- Footer Section 1 -->
+                <div class="footer-section">
+                    <h3>Prestige Estates</h3>
+                    <p>Your premier destination for luxury real estate. Specializing in high-end properties and discerning clientele for over 25 years.</p>
+                    <div class="card">
+  <a>
+    <svg class="socialSvg" viewBox="0 0 16 16">
+      <path
+        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"
+      ></path>
+    </svg>
+    <svg class="socialSvg" viewBox="0 0 16 16">
+      <path
+        d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0h.003zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"
+      ></path>
+    </svg>
+  </a>
+
+  <a>
+    <svg class="socialSvg" viewBox="0 0 16 16">
+      <path
+        d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"
+      ></path>
+    </svg>
+    <svg class="socialSvg" viewBox="0 0 16 16">
+      <path
+        d="M5.026 15c6.038 0 9.341-5.003 9.341-9.334 0-.14 0-.282-.006-.422A6.685 6.685 0 0 0 16 3.542a6.658 6.658 0 0 1-1.889.518 3.301 3.301 0 0 0 1.447-1.817 6.533 6.533 0 0 1-2.087.793A3.286 3.286 0 0 0 7.875 6.03a9.325 9.325 0 0 1-6.767-3.429 3.289 3.289 0 0 0 1.018 4.382A3.323 3.323 0 0 1 .64 6.575v.045a3.288 3.288 0 0 0 2.632 3.218 3.203 3.203 0 0 1-.865.115 3.23 3.23 0 0 1-.614-.057 3.283 3.283 0 0 0 3.067 2.277A6.588 6.588 0 0 1 .78 13.58a6.32 6.32 0 0 1-.78-.045A9.344 9.344 0 0 0 5.026 15z"
+      ></path>
+    </svg>
+  </a>
+
+  <a>
+    <svg class="socialSvg" viewBox="0 0 448 512">
+      <path
+        d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"
+      ></path>
+    </svg>
+    <svg class="socialSvg" viewBox="0 0 448 512">
+      <path
+        d="M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"
+      ></path>
+    </svg>
+  </a>
+
+  <a>
+    <svg class="socialSvg" viewBox="0 0 16 16">
+      <path
+        d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"
+      ></path>
+    </svg>
+    <svg class="socialSvg" viewBox="0 0 16 16">
+      <path
+        d="M13.601 2.326A7.854 7.854 0 0 0 7.994 0C3.627 0 .068 3.558.064 7.926c0 1.399.366 2.76 1.057 3.965L0 16l4.204-1.102a7.933 7.933 0 0 0 3.79.965h.004c4.368 0 7.926-3.558 7.93-7.93A7.898 7.898 0 0 0 13.6 2.326zM7.994 14.521a6.573 6.573 0 0 1-3.356-.92l-.24-.144-2.494.654.666-2.433-.156-.251a6.56 6.56 0 0 1-1.007-3.505c0-3.626 2.957-6.584 6.591-6.584a6.56 6.56 0 0 1 4.66 1.931 6.557 6.557 0 0 1 1.928 4.66c-.004 3.639-2.961 6.592-6.592 6.592zm3.615-4.934c-.197-.099-1.17-.578-1.353-.646-.182-.065-.315-.099-.445.099-.133.197-.513.646-.627.775-.114.133-.232.148-.43.05-.197-.1-.836-.308-1.592-.985-.59-.525-.985-1.175-1.103-1.372-.114-.198-.011-.304.088-.403.087-.088.197-.232.296-.346.1-.114.133-.198.198-.33.065-.134.034-.248-.015-.347-.05-.099-.445-1.076-.612-1.47-.16-.389-.323-.335-.445-.34-.114-.007-.247-.007-.38-.007a.729.729 0 0 0-.529.247c-.182.198-.691.677-.691 1.654 0 .977.71 1.916.81 2.049.098.133 1.394 2.132 3.383 2.992.47.205.84.326 1.129.418.475.152.904.129 1.246.08.38-.058 1.171-.48 1.338-.943.164-.464.164-.86.114-.943-.049-.084-.182-.133-.38-.232z"
+      ></path>
+    </svg>
+  </a>
+</div>
+
+                </div>
+
+                <!-- Footer Section 2 -->
+                <div class="footer-section">
+                    <h3>Contact Information</h3>
+                    <p>📍 500 Park Avenue, Manhattan, NY 10022</p>
+                    <p>📞 (212) LUXURY-1</p>
+                    <p>✉️ hello@prestigeestates.com</p>
+                    <p>🕐 Mon–Fri: 9am–8pm | Sat: 10am–6pm</p>
+                </div>
+
+                <!-- Footer Section 3 -->
+                <div class="footer-section">
+                    <h3>Quick Links</h3>
+                    <a href="#featured">Browse Listings</a>
+                    <a href="#about">About Us</a>
+                    <a href="#case-studies">Success Stories</a>
+                    <a href="#contact">Contact</a>
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+
+                <!-- Footer Section 4 -->
+                <div class="footer-section">
+                    <h3>Office Location</h3>
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00601592346819!3d40.75679407138027!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c259a9aeb00001%3A0x5e8f1a3f3f3f3f3f!2s500%20Park%20Ave%2C%20New%20York%2C%20NY%2010022!5e0!3m2!1sen!2sus!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Prestige Estates LLC. All rights reserved. | Licensed Real Estate Broker | Privacy Policy | Terms of Service</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Scroll animations
+        const observerOptions = {
+            threshold: 0.1,
+            rootMargin: '0px 0px -100px 0px'
+        };
+
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+
+        // Search form
+        document.getElementById('searchForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const location = document.getElementById('location').value;
+            const price = document.getElementById('price').value;
+            const type = document.getElementById('type').value;
+            
+            const resultsDiv = document.getElementById('resultsPreview');
+            resultsDiv.innerHTML = `
+                <p><strong>✓ Search Results:</strong> Found 12 luxury properties matching your criteria.</p>
+                <p>Location: ${location} | Max Price: ${parseInt(price).toLocaleString()} | Type: ${type}</p>
+                <p><a href="#featured" style="color: var(--gold); text-decoration: none; font-weight: 600;">View all matching listings →</a></p>
+            `;
+            resultsDiv.classList.add('show');
+        });
+
+        // Contact form
+        document.getElementById('contactForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('cname').value;
+            const email = document.getElementById('cemail').value;
+            const phone = document.getElementById('cphone').value;
+            
+            alert(`Thank you, ${name}! We've received your inquiry. Our luxury real estate specialist will contact you at ${phone} within 2 hours to discuss your ideal property. Expect excellence.`);
+            
+            this.reset();
+        });
+
+        // Smooth scroll for navigation
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                const href = this.getAttribute('href');
+                if (href !== '#') {
+                    e.preventDefault();
+                    const target = document.querySelector(href);
+                    if (target) {
+                        target.scrollIntoView({
+                            behavior: 'smooth',
+                            block: 'start'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
